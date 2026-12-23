@@ -7,8 +7,8 @@
 **The Cat Did It** — one funny picture for the Caught Red-Pawed Christmas
 contest: a dog frozen beside the ruined Christmas dinner, cranberry paw
 prints marching across the tablecloth straight to him, a drumstick still
-hidden behind his back, gravy on his muzzle, a crooked tinsel halo, and
-the entire defence in one speech bubble. The turkey is picked clean to
+hidden behind his back, gravy on his muzzle, parsley on his chin, a
+crooked tinsel halo, and the entire defence in one speech bubble. The turkey is picked clean to
 the ribs; the gravy boat, pudding, plates and candle did not survive.
 
 `entry.png` (1024×1024) is drawn by `draw_entry.py` with PIL at 4× and
