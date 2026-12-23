@@ -16,6 +16,16 @@ downscaled. `main.py` is standard-library only: it copies the committed
 `entry.png` to `/output/entry.png` byte for byte and chmods the output
 file 0644.
 
+## Reading the evidence
+
+The joke is built as a chain of clues that all point the same way, so it
+reads at thumbnail size: cranberry-red paw prints cross the white
+tablecloth and stop at the dog; the turkey is stripped to the ribs while
+a drumstick stays hidden behind his back; gravy rings his muzzle and a
+sprig of parsley clings to his chin; the crooked tinsel halo sells the
+innocent act that his one-line defence — "The Cat Did It" — completes.
+Nothing in the frame argues for him, which is exactly the point.
+
 ## Run it
 
 ```sh
